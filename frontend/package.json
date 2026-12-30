@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@capacitor/android": "^7.6.10",
-    "@capacitor/cli": "^7.6.10",
+    "@capacitor/cli": "^9.2.1",
     "@capacitor/core": "^7.6.10",
     "@liquid-dom/core": "^0.1.1",
     "@liquid-dom/layout": "^0.2.0",
